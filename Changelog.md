@@ -1,0 +1,40 @@
+# This is a log for overall changes to the project, like converting between languages and so on.
+
+## Creation of this repo (30/01/2020)
+1. Cloned https://github.com/itu-devops/2020-spring
+```
+$ git clone https://github.com/itu-devops/2020-spring
+``` 
+2. Changed into the `session_1` directory where the `remote_code` was located.
+```
+$ cd itu-devops/2020-spring
+```
+3. Copied the `remote_code` directory outside the main repository folder
+```
+$ cp -r ./remote_code ../../../remote_code
+```
+4. Changed into that new directory
+5. Created org and repo on github
+6. Initialized new git repository
+```
+$ git init
+```
+7. Added all files to the git repositry
+```
+$ git add -A
+```
+8. Created commit
+```
+$ git commit -m "First commit"
+```
+7. Added github repo as remote
+```
+$ git remote add origin git@github.itu.dk:Devoops-2020/ITU-MiniTwit.git
+```
+8. Pushed code to repository
+```
+$ git push -u origin master
+```
+## Migrate to python3 (30/01/2020)
+1. used 2to3 tool for minitwit.py to update to python3. [Pullrequest](https://github.itu.dk/Devoops-2020/ITU-MiniTwit/pull/4)
+2. Created a requirements file for the projects.
