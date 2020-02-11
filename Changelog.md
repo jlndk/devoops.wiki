@@ -38,3 +38,10 @@ $ git push -u origin master
 ## Migrate to python3 (30/01/2020)
 1. used 2to3 tool for minitwit.py to update to python3. [Pullrequest](https://github.itu.dk/Devoops-2020/ITU-MiniTwit/pull/4)
 2. Created a requirements file for the projects.
+
+
+##Migrate to C#
+We chose to migrate to C# as it is one of the most used languages in the danish industry, and since the .NET library offers a lot of cool things for working with DevOps.
+1. Start project as ASP.NET Core Web Application Using MVC 5.
+2. Refactor Flask HTML files into Razor Views for MVC.
+3. Switched from SQLite to EntityFrameworkCore (we did this early since it was honestly easier than trying to remake the original code then edit it later).
