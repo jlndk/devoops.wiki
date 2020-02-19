@@ -9,3 +9,4 @@
    * [testing] xunit
    * [testing] coverlet
    * [testing] MS.NET.Test.Sdk
+   * [tool] EntityFrameworkCore
