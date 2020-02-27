@@ -1,5 +1,10 @@
 # This is a log for overall changes to the project, like converting between languages and so on.
 
+## Thoughts on removing control.sh
+We removed control.sh. So sad. But not really. We did this because of two reasons:
+1. We had a hard to replicating its exact behaviour. This is mainly because it uses some concepts that works well it bash, like running a program and piping its output somewhere, which is harder to do in a C# program.
+2. We felt that most or all of the scripts features were easily replicated using the dotnet CLI.
+
 ## Creation of this repo (30/01/2020)
 1. Cloned https://github.com/itu-devops/2020-spring
 ```
